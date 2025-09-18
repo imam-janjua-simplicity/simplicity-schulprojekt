@@ -26,7 +26,7 @@ Im Onlineshop werden Produkte gekauft. Hinter jedem Produkt stehen Daten, die an
 
 ## Logistik
 
-In der Logistik werden Aufträge aus verschiedenen Quellsystemen bearbeitet. Diese Quellsysteme exportieren die Aufträge in unterschiedlichen Formaten. Für unseren Onlineshop benötigen wir JSON-Dateien, daher muss die vorhandene CSV-Datei (`logistig/output.csv`) in eine JSON-Datei (`logistik/output.json`) konvertiert werden. Dafür kann die Funktion `convert_csv_file_to_json` genutzt werden.
+In der Logistik werden Aufträge aus verschiedenen Quellsystemen bearbeitet. Diese Quellsysteme exportieren die Aufträge in unterschiedlichen Formaten. Für die Logistik benötigen wir JSON-Dateien, daher muss die vorhandene CSV-Datei (`logistik/output.csv`) in eine JSON-Datei (`logistik/output.json`) konvertiert werden. Dafür kann die Funktion `convert_csv_file_to_json` genutzt werden.
 
 Damit keine Fehler passieren, wird geprüft, ob die Datei eine `orderId` enthält. Damit das Paket an eure Schul Adresse geliefert wird, ändere bitte:
 - `customerName` → "Gesamtschule Oelde"
